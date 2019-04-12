@@ -1,4 +1,4 @@
-# The Text Class
+# The Button Class
 
 ### Has 2 constructors
  - One in case the button has a "pathOn" path only
