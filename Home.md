@@ -1,8 +1,8 @@
 # Welcome to the Virusito wiki!
 intro
 ## Clases
-* [joystick](melapelas.com)
-* [texto](melapelas.com)
-* [boton](melapelas.com)
+* [JoyStick](melapelas.com)
+* [Texto](melapelas.com)
+* [Button](melapelas.com)
 * [Pantalla](melapelas.com)
 
