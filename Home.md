@@ -1,3 +1,4 @@
+![MainCharacter](https://github.com/r7perezyera/Virusito/blob/master/android/assets/Personajes/Main_Front.png)
 # Welcome to the Virusito wiki!
 intro
 ## Clases
