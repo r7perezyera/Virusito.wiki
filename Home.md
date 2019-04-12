@@ -4,6 +4,6 @@ intro
 ## Clases
 * [JoyStick](https://github.com/r7perezyera/Virusito/wiki/Joystick)
 * [Texto](https://github.com/r7perezyera/Virusito/wiki/Text)
-* [Button](melapelas.com)
-* [Pantalla](melapelas.com)
+* [Button](https://github.com/r7perezyera/Virusito/wiki/Button)
+* [Screen](https://github.com/r7perezyera/Virusito/wiki/Screen)
 
