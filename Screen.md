@@ -1,10 +1,10 @@
-#The Master Screen superclass (Abstract) (MasterScreen.java)
+# The Master Screen superclass (Abstract) (MasterScreen.java)
 
 Represents the behavior ANY screen can and should have.
 Implements Screen (from LibGDX)
 It is abstract, so its methods should be overridden in its subclasses.
 
-###Contents (all Screen classes will inherit these)
+### Contents (all Screen classes will inherit these)
 ```java
     // Atributos disponibles en todas las clases del proyecto
     public static final float WIDTH = 1280;
